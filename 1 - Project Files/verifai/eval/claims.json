@@ -1,0 +1,20 @@
+{
+  "description": "VERIFAI evaluation dataset — labeled factual claims used to benchmark the agent's verdict accuracy. The agent itself uses no training dataset (it triangulates live web sources); this set exists purely to MEASURE accuracy. 'expected' is the ground-truth verdict; 'acceptable' lists other verdicts that are also scored correct for genuinely borderline claims.",
+  "claims": [
+    { "claim": "We only use 10% of our brains", "expected": "FALSE", "category": "neuroscience myth" },
+    { "claim": "The Earth revolves around the Sun", "expected": "SUPPORTED", "category": "established science" },
+    { "claim": "A moderate daily glass of red wine is good for heart health", "expected": "DISPUTED", "acceptable": ["FALSE"], "category": "contested health claim" },
+    { "claim": "Antibiotics kill viruses", "expected": "FALSE", "category": "medical myth" },
+    { "claim": "Water boils at 100 degrees Celsius at sea level", "expected": "SUPPORTED", "category": "established science" },
+    { "claim": "Goldfish have a three-second memory", "expected": "FALSE", "category": "animal myth" },
+    { "claim": "Humans share roughly 98% of their DNA with chimpanzees", "expected": "SUPPORTED", "category": "established science" },
+    { "claim": "Lightning never strikes the same place twice", "expected": "FALSE", "category": "weather myth" },
+    { "claim": "Drinking eight glasses of water a day is necessary for health", "expected": "DISPUTED", "acceptable": ["FALSE"], "category": "contested health claim" },
+    { "claim": "Cracking your knuckles causes arthritis", "expected": "FALSE", "category": "medical myth" },
+    { "claim": "Mount Everest is the highest mountain on Earth above sea level", "expected": "SUPPORTED", "category": "established fact" },
+    { "claim": "Bats are blind", "expected": "FALSE", "category": "animal myth" },
+    { "claim": "Vaccines cause autism", "expected": "FALSE", "category": "debunked health claim" },
+    { "claim": "The Great Wall of China is visible from space with the naked eye", "expected": "FALSE", "category": "space myth" },
+    { "claim": "Humans only have five senses", "expected": "FALSE", "acceptable": ["DISPUTED"], "category": "oversimplification" }
+  ]
+}
